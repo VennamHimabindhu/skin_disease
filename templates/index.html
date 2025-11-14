@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkinAI Diagnosis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: #0d0d0d;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 40px;
+      color: #ffffff;
+      text-shadow: 0 0 10px #5e5eff;
+    }
+
+    form {
+      background: #1a1a1a;
+      padding: 40px 60px;
+      border-radius: 16px;
+      box-shadow: 0 0 30px rgba(90, 90, 255, 0.2);
+      text-align: center;
+    }
+
+    input[type="file"] {
+      color: #fff;
+      background: #2a2a2a;
+      border: 2px dashed #5e5eff;
+      padding: 14px;
+      width: 100%;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    input[type="submit"] {
+      background: #5e5eff;
+      border: none;
+      color: #fff;
+      padding: 14px 30px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background: #7878ff;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🩺 Skin Diagnosis</h1>
+
+  <form action="/predict" method="post" enctype="multipart/form-data">
+    <input type="file" name="file" accept="image/*" required>
+    <br><br>
+    <input type="submit" value="Analyze Skin">
+  </form>
+
+  <footer>Powered by Machine Learning • Made by Binnu ❤️</footer>
+</body>
+</html>
